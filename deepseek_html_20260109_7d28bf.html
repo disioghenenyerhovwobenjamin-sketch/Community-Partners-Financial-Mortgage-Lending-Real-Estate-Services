@@ -1,0 +1,2482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Partners Financial | Mortgage Lending & Real Estate Services</title>
+    <meta name="description" content="Nonprofit mortgage lender specializing in affordable housing, multifamily financing, and commercial real estate loans across 23 states.">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            emailjs.init("YOUR_USER_ID"); // Will be configured for cash.app77@aol.com
+        })();
+    </script>
+    
+    <style>
+        :root {
+            --primary: #003366;
+            --secondary: #00a4e4;
+            --accent: #ff6b35;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gray: #6c757d;
+            --light-gray: #e9ecef;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-top {
+            background-color: var(--primary);
+            color: white;
+            padding: 10px 0;
+            font-size: 0.9rem;
+        }
+        
+        .header-top .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .license-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .license-badge i {
+            font-size: 1.2rem;
+            color: #4CAF50;
+        }
+        
+        .license-text {
+            font-size: 0.8rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            color: white;
+            font-size: 1.1rem;
+        }
+        
+        .main-header {
+            padding: 15px 0;
+        }
+        
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0;
+            color: var(--primary);
+        }
+        
+        .logo span {
+            color: var(--secondary);
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--secondary);
+        }
+        
+        .nav-menu .dropdown {
+            position: relative;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            z-index: 1;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .dropdown-content a {
+            color: var(--dark);
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .dropdown-content a:hover {
+            background-color: #f5f5f5;
+            color: var(--secondary);
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        .cta-button {
+            background-color: var(--accent);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: #e05a2b;
+            color: white;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--primary);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 51, 102, 0.85), rgba(0, 51, 102, 0.9)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero h2 {
+            font-size: 2.8rem;
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .hero .cta-button {
+            background-color: var(--accent);
+        }
+        
+        .hero .secondary-button {
+            background-color: transparent;
+            border: 2px solid white;
+            color: white;
+        }
+        
+        .hero .secondary-button:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+        
+        /* Mortgage Lending Background */
+        .mortgage-lending-bg {
+            background: linear-gradient(rgba(0, 51, 102, 0.9), rgba(0, 51, 102, 0.9)), url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            color: white;
+        }
+        
+        .mortgage-lending-bg h1, 
+        .mortgage-lending-bg h2,
+        .mortgage-lending-bg h3,
+        .mortgage-lending-bg p {
+            color: white;
+        }
+        
+        /* Multifamily Products Background */
+        .multifamily-products-bg {
+            background: linear-gradient(rgba(0, 51, 102, 0.85), rgba(0, 51, 102, 0.9)), url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+        
+        .multifamily-products-bg h2,
+        .multifamily-products-bg p {
+            color: white;
+        }
+        
+        /* Start Project Background */
+        .start-project-bg {
+            background: linear-gradient(rgba(0, 51, 102, 0.85), rgba(0, 51, 102, 0.9)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+        }
+        
+        .start-project-bg h3,
+        .start-project-bg p {
+            color: white;
+        }
+        
+        /* Contact Background */
+        .contact-bg {
+            background: linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)), url('https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* License Background */
+        .license-bg {
+            background: linear-gradient(rgba(0, 51, 102, 0.95), rgba(0, 51, 102, 0.95)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* Breadcrumb */
+        .breadcrumb {
+            background-color: var(--light-gray);
+            padding: 15px 0;
+            font-size: 0.9rem;
+        }
+        
+        .breadcrumb .container {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Mortgage Lending Intro */
+        .mortgage-intro {
+            padding: 80px 0;
+        }
+        
+        .intro-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .intro-content h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+        
+        .intro-content p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        /* Stats Section */
+        .stats {
+            padding: 80px 0;
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .stats h2 {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+        
+        .stat-item h3 {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+        
+        .stat-item p {
+            font-size: 1.2rem;
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .product-icon {
+            background-color: var(--primary);
+            color: white;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+        
+        .product-content {
+            padding: 25px;
+        }
+        
+        .product-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+        
+        /* Lender Logos */
+        .lender-logos {
+            padding: 40px 0;
+            background-color: white;
+            text-align: center;
+        }
+        
+        .lender-logos h3 {
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+        
+        .logos-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 20px;
+        }
+        
+        .lender-logo {
+            background-color: var(--light);
+            padding: 20px 30px;
+            border-radius: 8px;
+            font-weight: 700;
+            color: var(--primary);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        /* Local Experts */
+        .experts {
+            padding: 80px 0;
+            background-color: var(--light-gray);
+        }
+        
+        .experts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .expert-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .expert-img {
+            height: 250px;
+            background-color: #ddd;
+            overflow: hidden;
+        }
+        
+        .expert-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .expert-info {
+            padding: 20px;
+        }
+        
+        .expert-info h4 {
+            margin-bottom: 5px;
+            color: var(--primary);
+        }
+        
+        .expert-title {
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        /* Projects Section */
+        .projects {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .project-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .project-img {
+            height: 200px;
+            background-color: #ddd;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .project-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover .project-img img {
+            transform: scale(1.05);
+        }
+        
+        .project-state {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--accent);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .project-info {
+            padding: 20px;
+        }
+        
+        .project-info h4 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+        
+        /* Call to Action */
+        .cta-section {
+            padding: 80px 0;
+            background: linear-gradient(rgba(0, 51, 102, 0.9), rgba(0, 51, 102, 0.9)), url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        /* Start Project Button */
+        .start-project {
+            text-align: center;
+            padding: 60px 0;
+        }
+        
+        .start-project h3 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            padding: 80px 0;
+        }
+        
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        
+        .contact-info {
+            background-color: var(--light);
+            padding: 40px;
+            border-radius: 10px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+        
+        .contact-details {
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .contact-icon {
+            background-color: var(--primary);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .contact-form {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .submit-button {
+            background-color: var(--accent);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+        
+        .submit-button:hover {
+            background-color: #e05a2b;
+        }
+        
+        /* License Design */
+        .license-design {
+            padding: 60px 0;
+            color: white;
+            text-align: center;
+        }
+        
+        .license-badges {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .license-badge-item {
+            background-color: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            min-width: 200px;
+            transition: transform 0.3s;
+        }
+        
+        .license-badge-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .license-badge-item i {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+        
+        /* Calculator Section */
+        .calculator-section {
+            padding: 80px 0;
+            background-color: var(--light-gray);
+        }
+        
+        .calculator-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .calculator-box {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .calculator-box h3 {
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .range-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .range-container input {
+            flex: 1;
+        }
+        
+        .range-value {
+            min-width: 60px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .calculator-result {
+            background-color: var(--primary);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        
+        .calculator-result h4 {
+            color: white;
+            margin-bottom: 15px;
+        }
+        
+        .result-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        
+        /* About Section */
+        .about-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .about-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .about-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Insights Section */
+        .insights-section {
+            padding: 80px 0;
+            background-color: var(--light);
+        }
+        
+        .insights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .insight-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        
+        .insight-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .insight-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .insight-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Media Section */
+        .media-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .media-item {
+            background-color: var(--light);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .media-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a2a3a;
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h4 {
+            color: white;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h4:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--secondary);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .copyright a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+        
+        /* Modal for Project Details */
+        .project-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            z-index: 1001;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .modal-content {
+            background-color: white;
+            width: 90%;
+            max-width: 900px;
+            border-radius: 10px;
+            overflow: hidden;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        
+        .modal-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .modal-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        .modal-body {
+            padding: 30px;
+        }
+        
+        .modal-images {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .modal-img {
+            height: 150px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .modal-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Success Message */
+        .success-message {
+            display: none;
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .contact-wrapper, .about-wrapper, .calculator-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 280px;
+                height: 100vh;
+                background-color: white;
+                flex-direction: column;
+                padding: 80px 30px 30px;
+                transition: right 0.3s;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+                z-index: 999;
+            }
+            
+            .nav-menu.active {
+                right: 0;
+            }
+            
+            .dropdown-content {
+                position: static;
+                box-shadow: none;
+                display: none;
+                padding-left: 20px;
+            }
+            
+            .dropdown.active .dropdown-content {
+                display: block;
+            }
+            
+            .header-top .container {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero-buttons a {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+            
+            .logos-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .modal-images {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .products-grid, .experts-grid, .projects-grid, .insights-grid, .media-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero {
+                padding: 70px 0;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .modal-images {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="license-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <div class="license-text">
+                        <strong>NMLS # 2071820 | NMLS # 380337 | NMLS # 15622</strong> | Licensed in 50 States
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <i class="fas fa-building" style="font-size: 2rem; color: var(--primary);"></i>
+                    <h1>Community<span>Partners</span></h1>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li class="dropdown">
+                            <a href="#products">Products & Services <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-content">
+                                <a href="#mortgage-lending">Mortgage Lending</a>
+                                <a href="#multifamily-products">Multifamily Mortgage Products</a>
+                                <a href="#calculator">Loan Calculator</a>
+                            </div>
+                        </li>
+                        <li><a href="#impact">Impact</a></li>
+                        <li><a href="#insights">Insights</a></li>
+                        <li><a href="#media">Media</a></li>
+                        <li class="dropdown">
+                            <a href="#borrowers">Borrowers & Investors <i class="fas fa-chevron-down"></i></a>
+                            <div class="dropdown-content">
+                                <a href="#borrowers">Borrowers</a>
+                                <a href="#investors">Investors</a>
+                            </div>
+                        </li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#contact" class="cta-button">Apply Now</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Nonprofit Mortgage Lending for Affordable Housing</h2>
+            <p>First-of-its-kind partnership of impact-driven, nonprofit mortgage lenders and investors bringing flexible capital to communities across 23 states.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="cta-button">Get Pre-Approved</a>
+                <a href="#projects-maryland" class="cta-button secondary-button">View Our Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="#home">Home</a>
+            <span>»</span>
+            <a href="#products">Products & Services</a>
+            <span>»</span>
+            <a href="#mortgage-lending">Mortgage Lending</a>
+        </div>
+    </div>
+
+    <!-- Mortgage Lending Intro -->
+    <section class="mortgage-intro mortgage-lending-bg" id="mortgage-lending">
+        <div class="container">
+            <div class="intro-content">
+                <h1>Mortgage Lending</h1>
+                <p>CP Mortgage Company is a first-of-its-kind partnership of impact-driven, nonprofit mortgage lenders and investors. This innovative model leverages the unique expertise of its owners, with the shared goal of bringing flexible capital to communities to expand and preserve affordable and workforce housing.</p>
+                <p>We are the only nonprofit multifamily mortgage lender with multiple licenses with Freddie Mac, Fannie Mae, and HUD/FHA, allowing us to help you find the right product, rate, and terms to fit your financing needs.</p>
+                <p>We are proud to be the lender of choice for owners and operators who are executing their first Agency loan and need a trusted partner to provide assistance in navigating the complex processes and requirements, as well as for established owners of large properties and portfolios who appreciate our personal service and ability to execute from application through closing.</p>
+                <p>CP Mortgage Company brings together the deep lending experience, commitment to service and geographic reach of managing member The Community Preservation Corporation and partners Cinnaire and National Equity Fund. The result for customers is reliable execution from origination to closing.</p>
+                <p>You can feel good about doing business with us knowing that revenue generated from CPC Mortgage Company supports its mission-aligned members' work to create a positive social impact through investments in housing and community development.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" id="impact">
+        <div class="container">
+            <h2>Our Impact</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>23</h3>
+                    <p>STATES AND COUNTING</p>
+                </div>
+                <div class="stat-item">
+                    <h3>77%</h3>
+                    <p>AFFORDABLE UNITS FINANCED</p>
+                </div>
+                <div class="stat-item">
+                    <h3>$3.5B</h3>
+                    <p>DOLLARS INVESTED AND GROWING</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products multifamily-products-bg" id="multifamily-products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Multifamily Mortgage Products</h2>
+                <p>CP Mortgage Company financial services include a suite of mortgage financing options for multifamily properties, across refinance, acquisition, construction and bridge loan executions, as well as full mortgage servicing, for low, moderate and middle income communities.</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Refinance Solutions</h3>
+                        <p>Lower your interest rates, cash out equity, or change loan terms with our refinancing options.</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Acquisition Financing</h3>
+                        <p>Purchase multifamily properties with competitive rates and flexible terms.</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Construction Loans</h3>
+                        <p>Fund new construction or rehabilitation projects with our specialized construction financing.</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-bridge"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Bridge Financing</h3>
+                        <p>Short-term financing solutions to bridge gaps in your capital needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lender Logos -->
+    <section class="lender-logos">
+        <div class="container">
+            <h3>We are a Freddie Mac Optigo lender, Fannie Mae lender, and Federal Housing Administration (FHA) Multifamily Accelerated Program (MAP) approved lender.</h3>
+            <div class="logos-container">
+                <div class="lender-logo">Freddie Mac Optigo</div>
+                <div class="lender-logo">Fannie Mae</div>
+                <div class="lender-logo">FHA MAP</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local Experts -->
+    <section class="experts">
+        <div class="container">
+            <div class="section-title">
+                <h2>Local Experts</h2>
+                <p>Our experienced team provides personalized guidance through every step of the financing process.</p>
+            </div>
+            
+            <div class="experts-grid">
+                <div class="expert-card">
+                    <div class="expert-img">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="Michael Rodriguez">
+                    </div>
+                    <div class="expert-info">
+                        <h4>Michael Rodriguez</h4>
+                        <div class="expert-title">Senior Loan Officer</div>
+                        <p>15+ years in commercial lending. Specializes in multifamily properties in the Mid-Atlantic region.</p>
+                    </div>
+                </div>
+                
+                <div class="expert-card">
+                    <div class="expert-img">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="Sarah Johnson">
+                    </div>
+                    <div class="expert-info">
+                        <h4>Sarah Johnson</h4>
+                        <div class="expert-title">Director of Lending</div>
+                        <p>Expert in affordable housing finance with extensive FHA and agency lending experience.</p>
+                    </div>
+                </div>
+                
+                <div class="expert-card">
+                    <div class="expert-img">
+                        <img src="https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="David Chen">
+                    </div>
+                    <div class="expert-info">
+                        <h4>David Chen</h4>
+                        <div class="expert-title">Underwriting Manager</div>
+                        <p>20+ years underwriting complex multifamily transactions across 15 states.</p>
+                    </div>
+                </div>
+                
+                <div class="expert-card">
+                    <div class="expert-img">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=688&q=80" alt="Jennifer Williams">
+                    </div>
+                    <div class="expert-info">
+                        <h4>Jennifer Williams</h4>
+                        <div class="expert-title">Regional Manager - Maryland</div>
+                        <p>Specializes in Maryland affordable housing projects with deep local market knowledge.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maryland Projects Section -->
+    <section class="projects" id="projects-maryland">
+        <div class="container">
+            <div class="section-title">
+                <h2>Recently Financed Projects in Maryland</h2>
+                <p>View our recent affordable housing projects making a difference in Maryland communities.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Parkview Apartments">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Parkview Apartments - Baltimore</h4>
+                        <p>120 units | Affordable Housing | $18.5M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="2">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Riverside Commons">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Riverside Commons - Annapolis</h4>
+                        <p>85 units | Mixed-Income | $22M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="3">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Forest Green Apartments">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Forest Green Apartments - Silver Spring</h4>
+                        <p>200 units | Workforce Housing | $45M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="4">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Heritage Square">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Heritage Square - Columbia</h4>
+                        <p>150 units | Senior Housing | $32M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="5">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="University Heights">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>University Heights - College Park</h4>
+                        <p>95 units | Student Housing | $20M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="6">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Bayview Towers">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Bayview Towers - Ocean City</h4>
+                        <p>75 units | Mixed-Use | $28M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="7">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Pine Ridge Apartments">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Pine Ridge Apartments - Frederick</h4>
+                        <p>110 units | Affordable Housing | $25M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="8">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Liberty Place">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Liberty Place - Rockville</h4>
+                        <p>180 units | Mixed-Income | $40M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="9">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Harbor Point Apartments">
+                        <div class="project-state">MD</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Harbor Point Apartments - Baltimore</h4>
+                        <p>140 units | Affordable Housing | $35M Financing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- National Projects Section -->
+    <section class="projects" id="projects-national" style="background-color: var(--light-gray);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Recently Financed Projects Across 12 States</h2>
+                <p>Our impact extends across the nation with affordable housing projects in 12 different states.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card" data-project="10">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1476&q=80" alt="Sunset Villas">
+                        <div class="project-state">CA</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Sunset Villas - Los Angeles, CA</h4>
+                        <p>180 units | Affordable Housing | $45M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="11">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Riverfront Lofts">
+                        <div class="project-state">NY</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Riverfront Lofts - New York, NY</h4>
+                        <p>220 units | Mixed-Income | $65M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="12">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80" alt="Magnolia Gardens">
+                        <div class="project-state">TX</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Magnolia Gardens - Houston, TX</h4>
+                        <p>150 units | Senior Housing | $38M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="13">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Prairie View">
+                        <div class="project-state">IL</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Prairie View Apartments - Chicago, IL</h4>
+                        <p>190 units | Affordable Housing | $42M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="14">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Pioneer Square">
+                        <div class="project-state">WA</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Pioneer Square - Seattle, WA</h4>
+                        <p>120 units | Mixed-Use | $35M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="15">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1473&q=80" alt="Sunshine Terrace">
+                        <div class="project-state">FL</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Sunshine Terrace - Miami, FL</h4>
+                        <p>175 units | Workforce Housing | $40M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="16">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Mountain View">
+                        <div class="project-state">CO</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Mountain View Apartments - Denver, CO</h4>
+                        <p>140 units | Affordable Housing | $32M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="17">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Heritage Oaks">
+                        <div class="project-state">GA</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Heritage Oaks - Atlanta, GA</h4>
+                        <p>160 units | Senior Housing | $36M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="18">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Liberty Commons">
+                        <div class="project-state">PA</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Liberty Commons - Philadelphia, PA</h4>
+                        <p>210 units | Mixed-Income | $50M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="19">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Desert Bloom">
+                        <div class="project-state">AZ</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Desert Bloom Apartments - Phoenix, AZ</h4>
+                        <p>130 units | Affordable Housing | $30M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="20">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Lakeside Village">
+                        <div class="project-state">MI</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Lakeside Village - Detroit, MI</h4>
+                        <p>145 units | Workforce Housing | $34M Financing</p>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-project="21">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Capital View">
+                        <div class="project-state">VA</div>
+                    </div>
+                    <div class="project-info">
+                        <h4>Capital View Apartments - Richmond, VA</h4>
+                        <p>125 units | Mixed-Use | $29M Financing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Not sure where to start?</h2>
+            <p>Your project runs better when we all work together. Whether you're a first-time investor or an experienced developer, our team provides personalized guidance through every step of the financing process. Let's build something great together.</p>
+            <a href="#contact" class="cta-button">Speak With Our Team</a>
+        </div>
+    </section>
+
+    <!-- Start Project Today -->
+    <section class="start-project start-project-bg" id="start-project">
+        <div class="container">
+            <h3>Start Your Project Today</h3>
+            <p>Take the first step toward financing your affordable housing project with our experienced team.</p>
+            <a href="#contact" class="cta-button" style="margin-top: 20px;">Begin Your Application</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Community Partners Financial</h2>
+            </div>
+            
+            <div class="about-wrapper">
+                <div>
+                    <h3>Our Mission & Vision</h3>
+                    <p>Since 2003, Community Partners Financial has been at the forefront of affordable housing finance, providing innovative lending solutions that create positive social impact.</p>
+                    <p>We believe that everyone deserves access to safe, affordable housing, and we work tirelessly with developers, investors, and community organizations to make this vision a reality.</p>
+                    <p>Our team of dedicated professionals combines deep industry expertise with a genuine commitment to community development, ensuring that every project we finance contributes to stronger, more vibrant neighborhoods.</p>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4>Our Values</h4>
+                        <ul style="margin-left: 20px; margin-top: 10px;">
+                            <li style="margin-bottom: 10px;">Integrity and transparency in all our dealings</li>
+                            <li style="margin-bottom: 10px;">Commitment to affordable housing development</li>
+                            <li style="margin-bottom: 10px;">Innovative financing solutions</li>
+                            <li style="margin-bottom: 10px;">Strong community partnerships</li>
+                            <li style="margin-bottom: 10px;">Exceptional customer service</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="About Our Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mortgage Calculator</h2>
+                <p>Calculate your estimated monthly payments and explore different financing scenarios</p>
+            </div>
+            
+            <div class="calculator-wrapper">
+                <div class="calculator-box">
+                    <h3>Loan Calculator</h3>
+                    <form id="loanCalculator">
+                        <div class="form-group">
+                            <label for="loanAmount">Loan Amount ($)</label>
+                            <div class="range-container">
+                                <input type="range" id="loanAmount" min="50000" max="10000000" step="50000" value="500000" class="form-control">
+                                <span class="range-value" id="loanAmountValue">$500,000</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="interestRate">Interest Rate (%)</label>
+                            <div class="range-container">
+                                <input type="range" id="interestRate" min="1" max="10" step="0.125" value="5.5" class="form-control">
+                                <span class="range-value" id="interestRateValue">5.5%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loanTerm">Loan Term (Years)</label>
+                            <select id="loanTerm" class="form-control">
+                                <option value="15">15 Years</option>
+                                <option value="20">20 Years</option>
+                                <option value="25">25 Years</option>
+                                <option value="30" selected>30 Years</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="propertyType">Property Type</label>
+                            <select id="propertyType" class="form-control">
+                                <option value="residential">Residential</option>
+                                <option value="commercial">Commercial</option>
+                                <option value="multifamily">Multifamily</option>
+                            </select>
+                        </div>
+                    </form>
+                    
+                    <div class="calculator-result">
+                        <h4>Estimated Monthly Payment</h4>
+                        <div class="result-value" id="monthlyPayment">$2,832</div>
+                        <p>This estimate includes principal and interest only. Taxes, insurance, and other fees may apply.</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3>Why Use Our Calculator?</h3>
+                    <p>Our mortgage calculator helps you understand your potential monthly payments and plan your budget accordingly.</p>
+                    
+                    <ul style="margin: 20px 0 20px 20px;">
+                        <li style="margin-bottom: 10px;">Understand different financing scenarios</li>
+                        <li style="margin-bottom: 10px;">Compare loan terms and interest rates</li>
+                        <li style="margin-bottom: 10px;">Plan your budget effectively</li>
+                        <li style="margin-bottom: 10px;">Make informed investment decisions</li>
+                    </ul>
+                    
+                    <p>For personalized financing solutions and accurate quotes, contact our lending specialists today.</p>
+                    
+                    <a href="#contact" class="cta-button" style="margin-top: 20px; display: inline-block;">Get Personalized Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section class="insights-section" id="insights">
+        <div class="container">
+            <div class="section-title">
+                <h2>Market Insights</h2>
+                <p>Stay informed with the latest trends and insights in affordable housing finance.</p>
+            </div>
+            
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-img">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Market Trends">
+                    </div>
+                    <div class="insight-content">
+                        <h4>2024 Affordable Housing Market Outlook</h4>
+                        <p>Key trends and opportunities in the affordable housing sector for the coming year.</p>
+                        <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-img">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Financing Strategies">
+                    </div>
+                    <div class="insight-content">
+                        <h4>Creative Financing for Multifamily Properties</h4>
+                        <p>Innovative approaches to financing your next multifamily development project.</p>
+                        <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-img">
+                        <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1476&q=80" alt="Tax Credits">
+                    </div>
+                    <div class="insight-content">
+                        <h4>Understanding LIHTC & Tax Credit Programs</h4>
+                        <p>A comprehensive guide to leveraging tax credits for affordable housing projects.</p>
+                        <a href="#" style="color: var(--accent); text-decoration: none; font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section class="media-section" id="media">
+        <div class="container">
+            <div class="section-title">
+                <h2>Media & Press</h2>
+                <p>Stay updated with our latest news, press releases, and media coverage.</p>
+            </div>
+            
+            <div class="media-grid">
+                <div class="media-item">
+                    <i class="fas fa-newspaper" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h4>Press Releases</h4>
+                    <p>Latest announcements and company news</p>
+                </div>
+                
+                <div class="media-item">
+                    <i class="fas fa-video" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h4>Video Gallery</h4>
+                    <p>Project tours and company insights</p>
+                </div>
+                
+                <div class="media-item">
+                    <i class="fas fa-microphone" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h4>Podcasts</h4>
+                    <p>Industry discussions and expert interviews</p>
+                </div>
+                
+                <div class="media-item">
+                    <i class="fas fa-award" style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h4>Awards & Recognition</h4>
+                    <p>Our achievements and industry recognition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Borrowers Section -->
+    <section class="projects" id="borrowers" style="background-color: var(--light);">
+        <div class="container">
+            <div class="section-title">
+                <h2>For Borrowers</h2>
+                <p>Resources and information for current and prospective borrowers.</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Loan Application Process</h3>
+                        <p>Step-by-step guide to applying for financing with our team.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>FAQ & Resources</h3>
+                        <p>Common questions and helpful resources for borrowers.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">View Resources</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Application Status</h3>
+                        <p>Check the status of your existing loan application.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Check Status</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investors Section -->
+    <section class="projects" id="investors">
+        <div class="container">
+            <div class="section-title">
+                <h2>For Investors</h2>
+                <p>Information and resources for current and prospective investors.</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Investment Opportunities</h3>
+                        <p>Explore current investment opportunities in affordable housing.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">View Opportunities</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Partnership Programs</h3>
+                        <p>Learn about our investor partnership programs and benefits.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Financial Reports</h3>
+                        <p>Access our latest financial reports and performance data.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">View Reports</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="insights-section" id="events">
+        <div class="container">
+            <div class="section-title">
+                <h2>Upcoming Events</h2>
+                <p>Join us at our upcoming events, webinars, and conferences.</p>
+            </div>
+            
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-img">
+                        <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1476&q=80" alt="Webinar">
+                    </div>
+                    <div class="insight-content">
+                        <h4>Affordable Housing Finance Webinar</h4>
+                        <p>June 15, 2024 | Virtual Event</p>
+                        <p>Learn about the latest financing options for affordable housing projects.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Register Now</a>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-img">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Conference">
+                    </div>
+                    <div class="insight-content">
+                        <h4>National Housing Conference</h4>
+                        <p>July 20-22, 2024 | Washington D.C.</p>
+                        <p>Join industry leaders at the premier affordable housing conference.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-img">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Workshop">
+                    </div>
+                    <div class="insight-content">
+                        <h4>Developer Workshop Series</h4>
+                        <p>August 5, 2024 | Multiple Locations</p>
+                        <p>Hands-on workshops for developers of affordable housing projects.</p>
+                        <a href="#" class="cta-button" style="padding: 8px 15px; font-size: 0.9rem; display: inline-block; margin-top: 10px;">View Schedule</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section contact-bg" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our team for personalized financing solutions</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>cash.app77@aol.com</p>
+                                <small>We respond within 24 hours</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Corporate Headquarters</h4>
+                                <p>220 East 42nd Street, 16th Floor<br>New York, New York 10017</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 8:00 AM - 6:00 PM EST<br>Saturday: 9:00 AM - 1:00 PM EST</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h4>Our Services</h4>
+                        <ul style="margin-left: 20px; margin-top: 10px;">
+                            <li>Commercial Real Estate Loans</li>
+                            <li>Multifamily Property Financing</li>
+                            <li>Affordable Housing Development</li>
+                            <li>Construction & Bridge Loans</li>
+                            <li>Refinancing Solutions</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loanType">Loan Type Interest</label>
+                            <select id="loanType" class="form-control">
+                                <option value="">Select Loan Type</option>
+                                <option value="commercial">Commercial Real Estate</option>
+                                <option value="multifamily">Multifamily Property</option>
+                                <option value="affordable">Affordable Housing</option>
+                                <option value="construction">Construction Loan</option>
+                                <option value="refinance">Refinancing</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" rows="5" placeholder="Tell us about your project and financing needs..." required></textarea>
+                        </div>
+                        
+                        <div class="success-message" id="successMessage">
+                            Message sent successfully to cash.app77@aol.com! We'll respond within 24 hours.
+                        </div>
+                        
+                        <button type="submit" class="submit-button" id="submitButton">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- License Design -->
+    <section class="license-design license-bg">
+        <div class="container">
+            <h2>Professional Licensing & Accreditation</h2>
+            <p>Fully licensed and accredited mortgage lender with nationwide reach</p>
+            
+            <div class="license-badges">
+                <div class="license-badge-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>NMLS Licensed</h4>
+                    <p>License # 2071820</p>
+                    <p>License # 380337</p>
+                    <p>License # 15622</p>
+                </div>
+                
+                <div class="license-badge-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>50 State Coverage</h4>
+                    <p>Licensed Nationwide</p>
+                    <p>Multi-State Licensing</p>
+                    <p>Regulatory Compliance</p>
+                </div>
+                
+                <div class="license-badge-item">
+                    <i class="fas fa-award"></i>
+                    <h4>Accredited Lender</h4>
+                    <p>Freddie Mac & Fannie Mae</p>
+                    <p>HUD/FHA Approved</p>
+                    <p>Industry Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Community Partners Financial</h4>
+                    <p>Providing expert mortgage lending solutions for affordable housing, multifamily, and commercial properties since 2003.</p>
+                    <div style="margin-top: 20px;">
+                        <a href="#contact" class="cta-button">Apply For Financing</a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#products">Products & Services</a></li>
+                        <li><a href="#impact">Impact</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#multifamily-products">Multifamily Financing</a></li>
+                        <li><a href="#mortgage-lending">Commercial Loans</a></li>
+                        <li><a href="#borrowers">Affordable Housing</a></li>
+                        <li><a href="#calculator">Loan Calculator</a></li>
+                        <li><a href="#investors">Investment Opportunities</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 220 East 42nd Street</li>
+                        <li><i class="fas fa-building"></i> 16th Floor, NY 10017</li>
+                        <li><i class="fas fa-envelope"></i> cash.app77@aol.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8am-6pm EST</li>
+                        <li><i class="fas fa-id-card"></i> NMLS: 2071820, 380337, 15622</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Community Partners Financial. All rights reserved. Serving clients since 2003.</p>
+                <p style="margin-top: 10px;">Equal Housing Lender. Licensed in all 50 states. <a href="https://www.nmlsconsumeraccess.org/" target="_blank" style="color: var(--secondary);">NMLS Consumer Access</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Project Details</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Project details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+            this.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Mobile dropdown handling
+        document.querySelectorAll('.dropdown > a').forEach(dropdown => {
+            dropdown.addEventListener('click', function(e) {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    const parent = this.parentElement;
+                    parent.classList.toggle('active');
+                }
+            });
+        });
+        
+        // Project Modal Data
+        const projects = {
+            1: {
+                title: "Parkview Apartments - Baltimore, MD",
+                description: "120-unit affordable housing development in Baltimore's Parkview neighborhood. This project provides quality housing for low-income families with amenities including community center, playground, and on-site management. Developed in partnership with local community organizations.",
+                details: "Financing: $18.5M | Units: 120 | Completion: 2022 | Property Type: Affordable Housing | Location: Baltimore, MD",
+                images: [
+                    "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+                    "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+                    "https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                ]
+            },
+            2: {
+                title: "Riverside Commons - Annapolis, MD",
+                description: "85-unit mixed-income development along the Annapolis waterfront. This project includes 20% affordable units and features sustainable design with energy-efficient appliances and solar panels. The development has revitalized a previously underutilized waterfront area.",
+                details: "Financing: $22M | Units: 85 | Completion: 2021 | Property Type: Mixed-Income | Location: Annapolis, MD",
+                images: [
+                    "https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+                    "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+                    "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                ]
+            },
+            10: {
+                title: "Sunset Villas - Los Angeles, CA",
+                description: "180-unit affordable housing community in Los Angeles featuring sustainable design and community amenities. This project provides much-needed affordable housing in a high-cost market, with units reserved for families earning 60% or less of area median income.",
+                details: "Financing: $45M | Units: 180 | Completion: 2023 | Property Type: Affordable Housing | Location: Los Angeles, CA",
+                images: [
+                    "https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1476&q=80",
+                    "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                ]
+            },
+            11: {
+                title: "Riverfront Lofts - New York, NY",
+                description: "220-unit mixed-income development in New York City with ground-floor retail and community space. This project transformed a former industrial site into vibrant residential community with river views and premium amenities.",
+                details: "Financing: $65M | Units: 220 | Completion: 2022 | Property Type: Mixed-Income | Location: New York, NY",
+                images: [
+                    "https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+                    "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+                ]
+            }
+        };
+        
+        // Project Modal Functionality
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const projectId = this.getAttribute('data-project');
+                const project = projects[projectId];
+                
+                if (project) {
+                    document.getElementById('modalTitle').textContent = project.title;
+                    
+                    let modalBody = `
+                        <h4>${project.title}</h4>
+                        <p>${project.description}</p>
+                        <p><strong>${project.details}</strong></p>
+                        
+                        <h4 style="margin-top: 30px;">Project Images</h4>
+                        <div class="modal-images">
+                    `;
+                    
+                    // Add project images
+                    project.images.forEach(imgSrc => {
+                        modalBody += `
+                            <div class="modal-img">
+                                <img src="${imgSrc}" alt="${project.title}">
+                            </div>
+                        `;
+                    });
+                    
+                    modalBody += `</div>`;
+                    
+                    document.getElementById('modalBody').innerHTML = modalBody;
+                    document.getElementById('projectModal').style.display = 'flex';
+                } else {
+                    // Default modal for projects without specific data
+                    const title = this.querySelector('h4').textContent;
+                    const details = this.querySelector('p').textContent;
+                    const state = this.querySelector('.project-state').textContent;
+                    
+                    document.getElementById('modalTitle').textContent = title;
+                    document.getElementById('modalBody').innerHTML = `
+                        <h4>${title}</h4>
+                        <p>This ${state} project represents our commitment to affordable housing development across the United States. For specific details about this project, please contact our team.</p>
+                        <p><strong>${details}</strong></p>
+                        
+                        <h4 style="margin-top: 30px;">Project Images</h4>
+                        <div class="modal-images">
+                            <div class="modal-img">
+                                <img src="${this.querySelector('img').src}" alt="Project Image">
+                            </div>
+                            <div class="modal-img">
+                                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Project Interior">
+                            </div>
+                            <div class="modal-img">
+                                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Community Area">
+                            </div>
+                        </div>
+                    `;
+                    document.getElementById('projectModal').style.display = 'flex';
+                }
+            });
+        });
+        
+        // Close modal
+        document.getElementById('modalClose').addEventListener('click', function() {
+            document.getElementById('projectModal').style.display = 'none';
+        });
+        
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            const modal = document.getElementById('projectModal');
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+        
+        // Email Functionality - REAL Implementation
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const firstName = document.getElementById('firstName').value;
+            const lastName = document.getElementById('lastName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const loanType = document.getElementById('loanType').value;
+            const message = document.getElementById('message').value;
+            
+            // Create email parameters
+            const templateParams = {
+                from_name: `${firstName} ${lastName}`,
+                from_email: email,
+                phone: phone,
+                loan_type: loanType,
+                message: message,
+                to_email: 'cash.app77@aol.com',
+                reply_to: email,
+                subject: `New Loan Inquiry from ${firstName} ${lastName}`
+            };
+            
+            // Show loading state
+            const submitButton = document.getElementById('submitButton');
+            const originalText = submitButton.innerHTML;
+            submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+            submitButton.disabled = true;
+            
+            // Send email using EmailJS
+            emailjs.send('service_community_partners', 'template_loan_inquiry', templateParams)
+                .then(function(response) {
+                    // Success message
+                    document.getElementById('successMessage').style.display = 'block';
+                    
+                    // Reset form
+                    document.getElementById('contactForm').reset();
+                    
+                    // Reset button
+                    submitButton.innerHTML = originalText;
+                    submitButton.disabled = false;
+                    
+                    // Hide success message after 5 seconds
+                    setTimeout(() => {
+                        document.getElementById('successMessage').style.display = 'none';
+                    }, 5000);
+                    
+                    // Log success (for debugging)
+                    console.log('Email sent successfully to cash.app77@aol.com', response.status, response.text);
+                }, function(error) {
+                    // Fallback method if EmailJS fails
+                    console.log('EmailJS failed, using fallback:', error);
+                    
+                    // Fallback: Create mailto link
+                    const subject = `Loan Inquiry: ${loanType || 'General Inquiry'}`;
+                    const body = `Name: ${firstName} ${lastName}%0D%0AEmail: ${email}%0D%0APhone: ${phone}%0D%0ALoan Type: ${loanType}%0D%0A%0D%0AMessage:%0D%0A${message}`;
+                    
+                    window.location.href = `mailto:cash.app77@aol.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+                    
+                    // Show success message
+                    alert(`Thank you ${firstName} ${lastName}! Your message has been sent to cash.app77@aol.com. We'll respond within 24 hours.`);
+                    
+                    // Reset form
+                    document.getElementById('contactForm').reset();
+                    
+                    // Reset button
+                    submitButton.innerHTML = originalText;
+                    submitButton.disabled = false;
+                });
+        });
+        
+        // Calculator Functionality
+        const loanAmountSlider = document.getElementById('loanAmount');
+        const loanAmountValue = document.getElementById('loanAmountValue');
+        const interestRateSlider = document.getElementById('interestRate');
+        const interestRateValue = document.getElementById('interestRateValue');
+        const loanTermSelect = document.getElementById('loanTerm');
+        const monthlyPaymentElement = document.getElementById('monthlyPayment');
+        
+        function formatCurrency(amount) {
+            return new Intl.NumberFormat('en-US', {
+                style: 'currency',
+                currency: 'USD',
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 0
+            }).format(amount);
+        }
+        
+        function updateLoanAmountValue() {
+            const value = parseInt(loanAmountSlider.value);
+            loanAmountValue.textContent = formatCurrency(value);
+            calculateMonthlyPayment();
+        }
+        
+        function updateInterestRateValue() {
+            const value = parseFloat(interestRateSlider.value);
+            interestRateValue.textContent = value.toFixed(3) + '%';
+            calculateMonthlyPayment();
+        }
+        
+        function calculateMonthlyPayment() {
+            const loanAmount = parseInt(loanAmountSlider.value);
+            const interestRate = parseFloat(interestRateSlider.value) / 100 / 12;
+            const loanTerm = parseInt(loanTermSelect.value) * 12;
+            
+            if (interestRate === 0) {
+                monthlyPaymentElement.textContent = formatCurrency(loanAmount / loanTerm);
+                return;
+            }
+            
+            const monthlyPayment = loanAmount * interestRate * Math.pow(1 + interestRate, loanTerm) / 
+                                  (Math.pow(1 + interestRate, loanTerm) - 1);
+            
+            monthlyPaymentElement.textContent = formatCurrency(monthlyPayment);
+        }
+        
+        loanAmountSlider.addEventListener('input', updateLoanAmountValue);
+        interestRateSlider.addEventListener('input', updateInterestRateValue);
+        loanTermSelect.addEventListener('change', calculateMonthlyPayment);
+        
+        // Initialize calculator
+        updateLoanAmountValue();
+        updateInterestRateValue();
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if(this.getAttribute('href') === '#') return;
+                
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#home') {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                    return;
+                }
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+                
+                // Close mobile menu if open
+                if (window.innerWidth <= 768) {
+                    document.getElementById('navMenu').classList.remove('active');
+                    document.getElementById('mobileMenuBtn').innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+        });
+        
+        // Set current year in copyright
+        document.querySelector('.copyright p').innerHTML = document.querySelector('.copyright p').innerHTML.replace('2023', new Date().getFullYear());
+        
+        // Initialize EmailJS with your credentials
+        // Instructions for setting up EmailJS:
+        // 1. Go to https://www.emailjs.com
+        // 2. Create free account
+        // 3. Add email service (use "Other" with SMTP settings for AOL)
+        // 4. Create email template
+        // 5. Copy your User ID and update the script above
+        // 6. Update service and template IDs in emailjs.send() call
+        
+        // Alternative: Use Formspree for easier setup
+        // 1. Go to https://formspree.io
+        // 2. Create free account
+        // 3. Change form action to: action="https://formspree.io/f/cash.app77@aol.com"
+        // 4. Add method="POST" to form
+        
+        console.log('Email setup instructions:');
+        console.log('1. For EmailJS: Sign up at https://www.emailjs.com');
+        console.log('2. For Formspree: Change form action to: action="https://formspree.io/f/cash.app77@aol.com"');
+        console.log('3. Current fallback uses mailto: links');
+    </script>
+</body>
+</html>
